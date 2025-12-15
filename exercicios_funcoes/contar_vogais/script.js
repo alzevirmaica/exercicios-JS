@@ -23,8 +23,6 @@
 //   resp.innerText = `A string "${frase}" tem ${contarVogais(frase)} vogais`
 // })
 
-const frase = "Olá eu sou Alzevir";
-
 function contarVogais(frase) {
   const vogais = "aeiouAEIOU";
 
@@ -39,5 +37,6 @@ function contarVogais(frase) {
   return count;
 }
 
+const frase = "Olá eu sou Alzevir";
 const resposta = `A string "${frase}" tem ${contarVogais(frase)} vogais`;
 console.log(resposta);
